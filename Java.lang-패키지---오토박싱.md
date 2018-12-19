@@ -25,3 +25,19 @@ Primitive type(기본 타입)을 Reference type(참조 타입)으로 사용하�
 마지막줄 처럼 Primitive type(i4)에 Reference type(i3)을 대입하고 싶다면 Reference type의 intValue();와 같은
 
 메서드를 사용해야 객체로 감싸져 있는것을 벗겨내고 Primitive type으로 사용할 수 있게된다.
+
+```
+Integer i3 = 5;
+int i5 = i3;
+```
+
+Java version 5 이후부터는 int i5 = i3; 와 같이 i5 = i3.intValue();와 같은 메서드를
+
+따로 사용하지 않아도 사용할 수 있다. "오토언박싱"이라고 한다.
+
+* 오토박싱
+기본 타입 데이터를 객체 타입 데이터로 자동 형변환
+* 오토언박싱
+오토박싱의 반대개념으로 객체 타입 데이터를 기본 타입 데이터로 자동 형변환
+
+ 
