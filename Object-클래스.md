@@ -10,3 +10,42 @@ toString : 클래스에 모든 값을 문자열로 반환해준다.
 hashCode : hashCode 값을 반환해준다.
 
 equals : 객체와 객체가 서로 같은지 true, false로 반환 해준다.
+
+
+***
+Car.java
+```
+package HelloWorld;
+
+public class Car
+{
+	String name;
+	int number;
+	
+	public Car(String name, int number)
+	{
+		this.name = name;
+		this.number = number;
+	}
+	
+	@Override
+	public String toString()
+	{
+		return "Car [name=" + name + ", number=" + number + "]";
+	}
+}
+```
+
+CarExam.java
+```
+package HelloWorld;
+
+public class CarExam
+{
+	public static void main(String[] args)
+	{
+		Car ex = new Car("Car", 1234);
+		System.out.println(ex.toString());
+	}
+}
+```
